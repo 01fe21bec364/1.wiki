@@ -41,5 +41,6 @@ int main()
         for(int i=0;i<m;i++)   
             {        printf("%d ",arr1[i]); 
                }    t2=time(NULL);
-            t=t2-t1;    printf("\n\nTime %d",t);}
+            t=t2-t1;    printf("\n\nTime %d",t);
+}
 
